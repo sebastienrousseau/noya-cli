@@ -27,7 +27,7 @@ jobs:
   # identity on the commit being built, and signed by a pinned key.
   # Passes without checking on a workflow_dispatch dry run.
   tag-signature:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-tag-signature.yml@80c5b746889fb72a52fdf1d686e54d0016c0ecf9
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-tag-signature.yml@5209a6522a27bee03eaf93554890dcff6ece2059
 
   validate:
     name: Validate
@@ -314,7 +314,7 @@ jobs:
   # the `artifacts` job produced (shared-reproducible-package.yml).
   reproducible:
     needs: artifacts
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-reproducible-package.yml@80c5b746889fb72a52fdf1d686e54d0016c0ecf9
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-reproducible-package.yml@5209a6522a27bee03eaf93554890dcff6ece2059
     with:
       package-args: --all-features --allow-dirty
 
@@ -362,7 +362,7 @@ jobs:
       # Cargo.lock, so a poisoned cache entry would flow into the
       # release (zizmor cache-poisoning). Release builds start clean.
 
-      - uses: taiki-e/install-action@ab49d3c64680143e184118bed66a46419fc15519 # v2.90.5
+      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2.90.8
         with:
           tool: cargo-auditable
       - name: Build (auditable)
@@ -437,7 +437,7 @@ jobs:
       # Cargo.lock, so a poisoned cache entry would flow into the
       # release (zizmor cache-poisoning). Release builds start clean.
 
-      - uses: taiki-e/install-action@ab49d3c64680143e184118bed66a46419fc15519 # v2.90.5
+      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2.90.8
         with:
           tool: cargo-auditable,cargo-deb,cargo-generate-rpm
       - name: Build (auditable)
