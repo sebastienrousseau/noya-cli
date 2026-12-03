@@ -13,7 +13,7 @@ version.
 
 ## Reporting a Vulnerability
 
-Email **sebastian.rousseau@gmail.com**. Do not open a public
+Use [GitHub private reporting](https://github.com/sebastienrousseau/noya-cli/security/advisories/new). Do not open a public
 issue for security reports.
 
 Include: description, steps to reproduce, affected versions,

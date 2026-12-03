@@ -13,7 +13,7 @@ documentation = "https://docs.rs/noya-cli"
 readme = "README.md"
 keywords = ["yaml", "cli", "formatter", "validator", "schema"]
 categories = ["command-line-utilities", "encoding"]
-authors = ["Sebastien Rousseau <sebastian.rousseau@gmail.com>"]
+authors = ["Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"]
 # Published to crates.io so end users can run
 # `cargo install noya-cli` to get the `noyafmt` and `noyavalidate`
 # binaries without cloning the repo. The `noyalib` library crate
@@ -80,7 +80,7 @@ assets = [
 # same staged-binary convention as generate-rpm above; manpages and
 # completions install to the Debian standard paths.
 [package.metadata.deb]
-maintainer = "Sebastien Rousseau <sebastian.rousseau@gmail.com>"
+maintainer = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
 copyright = "2026 Noyalib"
 extended-description = "noyafmt and noyavalidate: YAML formatter and JSON-Schema validator built on the noyalib library (pure Rust, no unsafe code)."
 section = "utils"
