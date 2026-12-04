@@ -1,4 +1,4 @@
-# Maintainer: Sebastien Rousseau <sebastian.rousseau@gmail.com>
+# Maintainer: Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 # noyalib-bin: pre-built noyafmt + noyavalidate from the signed,
 # SLSA-attested GitHub Release (musl static — no runtime deps).
 pkgname=noyalib-bin
