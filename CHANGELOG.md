@@ -11,6 +11,13 @@ and versions in lockstep with the
 [`noyalib`](https://github.com/sebastienrousseau/noyalib) core crate —
 see that repository's `CHANGELOG.md` for the release-wide notes.
 
+## [Unreleased]
+
+### Dependencies
+
+- clap 4.6.7 -> 4.6.10 (#142), clap_complete 4.6.11 -> 4.6.12 (#140)
+  and clap_mangen 0.3.3 -> 0.3.4 (#141).
+
 ## [v0.0.64] - 2026-11-24
 
 ### Changed
