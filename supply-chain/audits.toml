@@ -26,10 +26,40 @@ who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
 criteria = "safe-to-deploy"
 delta = "4.5.20 -> 4.6.4"
 
+[[audits.clap]]
+who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "4.6.4 -> 4.6.10"
+notes = "Reviewed by the maintainer before the v0.0.65 release."
+
 [[audits.clap_builder]]
 who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
 criteria = "safe-to-deploy"
 delta = "4.5.20 -> 4.6.2"
+
+[[audits.clap_builder]]
+who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "4.6.2 -> 4.6.10"
+notes = "Reviewed by the maintainer before the v0.0.65 release."
+
+[[audits.clap_complete]]
+who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+version = "4.6.12"
+notes = "Reviewed by the maintainer before the v0.0.65 release."
+
+[[audits.clap_derive]]
+who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+version = "4.6.9"
+notes = "Reviewed by the maintainer before the v0.0.65 release."
+
+[[audits.clap_mangen]]
+who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+version = "0.3.4"
+notes = "Reviewed by the maintainer before the v0.0.65 release."
 
 [[audits.colorchoice]]
 who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
@@ -380,6 +410,12 @@ delta = "0.27.2 -> 0.28.0"
 who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
 criteria = "safe-to-deploy"
 delta = "0.27.2 -> 0.28.0"
+
+[[audits.syn]]
+who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+version = "3.0.10"
+notes = "Reviewed by the maintainer before the v0.0.65 release."
 
 [[audits.tinystr]]
 who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
