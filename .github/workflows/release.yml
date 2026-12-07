@@ -27,7 +27,7 @@ jobs:
   # identity on the commit being built, and signed by a pinned key.
   # Passes without checking on a workflow_dispatch dry run.
   tag-signature:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-tag-signature.yml@80c5b746889fb72a52fdf1d686e54d0016c0ecf9
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-tag-signature.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
 
   validate:
     name: Validate
@@ -191,7 +191,7 @@ jobs:
             SBOM.txt
             SBOM.cdx.json
       - name: Install cosign
-        uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
       - name: Sign release artefacts (keyless)
         env:
           COSIGN_YES: "true"
@@ -314,7 +314,7 @@ jobs:
   # the `artifacts` job produced (shared-reproducible-package.yml).
   reproducible:
     needs: artifacts
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-reproducible-package.yml@80c5b746889fb72a52fdf1d686e54d0016c0ecf9
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-reproducible-package.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
     with:
       package-args: --all-features --allow-dirty
 
@@ -353,7 +353,7 @@ jobs:
         with:
           toolchain: stable
           targets: ${{ matrix.target }}
-      - uses: taiki-e/setup-cross-toolchain-action@12b7ad4acfa95a1476779d6c06699b96ec1691f8 # v1.42.0
+      - uses: taiki-e/setup-cross-toolchain-action@0375eb1d01bea430aa3202965839a7092960a23b # v1.43.1
         if: runner.os == 'Linux'
         with:
           target: ${{ matrix.target }}
@@ -362,7 +362,7 @@ jobs:
       # Cargo.lock, so a poisoned cache entry would flow into the
       # release (zizmor cache-poisoning). Release builds start clean.
 
-      - uses: taiki-e/install-action@ab49d3c64680143e184118bed66a46419fc15519 # v2.90.5
+      - uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2.90.11
         with:
           tool: cargo-auditable
       - name: Build (auditable)
@@ -437,7 +437,7 @@ jobs:
       # Cargo.lock, so a poisoned cache entry would flow into the
       # release (zizmor cache-poisoning). Release builds start clean.
 
-      - uses: taiki-e/install-action@ab49d3c64680143e184118bed66a46419fc15519 # v2.90.5
+      - uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2.90.11
         with:
           tool: cargo-auditable,cargo-deb,cargo-generate-rpm
       - name: Build (auditable)
@@ -707,7 +707,7 @@ jobs:
 
       - name: Install cosign
         if: steps.meta.outputs.PUSH == 'true'
-        uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
       - name: Sign container (keyless)
         if: steps.meta.outputs.PUSH == 'true'
         env:
