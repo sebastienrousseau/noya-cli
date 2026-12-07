@@ -33,3 +33,5 @@ crates/noyalib-wasm/Cargo.lock
 .corral-state.json
 # mdBook output (docs/book.toml)
 target-book/
+# Coverage build output (cargo llvm-cov --target-dir target-cov)
+target-cov/
