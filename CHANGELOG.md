@@ -13,10 +13,22 @@ see that repository's `CHANGELOG.md` for the release-wide notes.
 
 ## [Unreleased]
 
+## [v0.0.65] - 2026-12-07
+
+### Changed
+
+- The exact core pin advances to `=0.0.65`. The core now reports a
+  non-printable character in a scalar or comment at the character
+  itself, not where scanning stopped (noyalib #552), and its
+  `validate-schema` feature moves to jsonschema 0.63. The manpages
+  advance to 0.0.65 with it.
+
 ### Dependencies
 
 - clap 4.6.7 -> 4.6.10 (#142), clap_complete 4.6.11 -> 4.6.12 (#140)
   and clap_mangen 0.3.3 -> 0.3.4 (#141).
+- GitHub Actions group update (#146).
+- `regex` 1.13.2 in the lockfiles, which jsonschema 0.63 needs.
 
 ## [v0.0.64] - 2026-11-24
 
