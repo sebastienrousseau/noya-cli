@@ -48,7 +48,7 @@ clap_mangen   = "0.3"
 
 [dev-dependencies]
 criterion = "0.8"
-serde_json = "1.0"
+serde_json = "1.0.157"
 
 [[bench]]
 name = "cli_dispatch"
