@@ -362,7 +362,7 @@ jobs:
       # Cargo.lock, so a poisoned cache entry would flow into the
       # release (zizmor cache-poisoning). Release builds start clean.
 
-      - uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2.90.11
+      - uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
         with:
           tool: cargo-auditable
       - name: Build (auditable)
@@ -437,7 +437,7 @@ jobs:
       # Cargo.lock, so a poisoned cache entry would flow into the
       # release (zizmor cache-poisoning). Release builds start clean.
 
-      - uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2.90.11
+      - uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
         with:
           tool: cargo-auditable,cargo-deb,cargo-generate-rpm
       - name: Build (auditable)
