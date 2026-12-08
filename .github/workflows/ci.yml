@@ -58,26 +58,26 @@ jobs:
           CARGO_TARGET_DIR: ${{ runner.temp }}/noya-cli-assets
         run: make check-assets
   docs-lint:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-docs-lint.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-docs-lint.yml@dccbae30b622efb13c747150afa03222bbb72a44
   readme-examples:
     # Every ```rust block in README.md compiles against this crate.
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-readme-examples.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-readme-examples.yml@dccbae30b622efb13c747150afa03222bbb72a44
   yaml-test-suite:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-yaml-test-suite.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-yaml-test-suite.yml@dccbae30b622efb13c747150afa03222bbb72a44
   cargo-deny:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-cargo-deny.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-cargo-deny.yml@dccbae30b622efb13c747150afa03222bbb72a44
   cargo-vet:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-cargo-vet.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-cargo-vet.yml@dccbae30b622efb13c747150afa03222bbb72a44
   cargo-machete:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-cargo-machete.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-cargo-machete.yml@dccbae30b622efb13c747150afa03222bbb72a44
   reuse-lint:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-reuse.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-reuse.yml@dccbae30b622efb13c747150afa03222bbb72a44
   docs-strict:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-rustdoc-strict.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-rustdoc-strict.yml@dccbae30b622efb13c747150afa03222bbb72a44
   verify-signatures:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-verify-signatures.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-verify-signatures.yml@dccbae30b622efb13c747150afa03222bbb72a44
   test-matrix:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-test-matrix.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-test-matrix.yml@dccbae30b622efb13c747150afa03222bbb72a44
 
   # ── A+ rigor parity with the core ──────────────────────────────────
   coverage-gate:
@@ -90,7 +90,7 @@ jobs:
     # test anti-pattern the project forbids, so the floor is set at the
     # honest testable ceiling — high enough to catch a real regression,
     # not so high it demands covering unreachable code.
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-coverage.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-coverage.yml@dccbae30b622efb13c747150afa03222bbb72a44
     with:
       ignore-filename-regex: 'build\.rs$'
       fail-under-functions: 96
@@ -99,7 +99,7 @@ jobs:
 
   msrv-core:
     # Verifies the declared 1.89.0 floor actually builds.
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-msrv-core.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-msrv-core.yml@dccbae30b622efb13c747150afa03222bbb72a44
     with:
       toolchain: "1.89.0"
 
@@ -169,8 +169,8 @@ jobs:
   # zizmor: workflow security audit, failing at medium and above.
   # single-publisher: only release.yml may publish anything.
   actionlint:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-actionlint.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-actionlint.yml@dccbae30b622efb13c747150afa03222bbb72a44
   zizmor:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-zizmor.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-zizmor.yml@dccbae30b622efb13c747150afa03222bbb72a44
   single-publisher:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-single-publisher.yml@f777861836f8a9939ea814fa8e93cd9030a716a0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-single-publisher.yml@dccbae30b622efb13c747150afa03222bbb72a44
