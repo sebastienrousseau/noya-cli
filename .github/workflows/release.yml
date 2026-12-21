@@ -27,7 +27,7 @@ jobs:
   # identity on the commit being built, and signed by a pinned key.
   # Passes without checking on a workflow_dispatch dry run.
   tag-signature:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-tag-signature.yml@2b92abc0ea65c7d8fd3abbfaddf5d9e92b044ce0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-tag-signature.yml@9be7878cd3751e4e3bfdb6964d02e3767dbcd703
 
   validate:
     name: Validate
@@ -314,7 +314,7 @@ jobs:
   # the `artifacts` job produced (shared-reproducible-package.yml).
   reproducible:
     needs: artifacts
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-reproducible-package.yml@2b92abc0ea65c7d8fd3abbfaddf5d9e92b044ce0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-reproducible-package.yml@9be7878cd3751e4e3bfdb6964d02e3767dbcd703
     with:
       package-args: --all-features --allow-dirty
 
@@ -353,7 +353,7 @@ jobs:
         with:
           toolchain: stable
           targets: ${{ matrix.target }}
-      - uses: taiki-e/setup-cross-toolchain-action@926f9eb3af2b3f41b71e29cebb5615c3114be767 # v1.44.0
+      - uses: taiki-e/setup-cross-toolchain-action@2c4f1f98ffaee85d11b5409fb11d468fa847abf2 # v1.45.0
         if: runner.os == 'Linux'
         with:
           target: ${{ matrix.target }}
@@ -362,7 +362,7 @@ jobs:
       # Cargo.lock, so a poisoned cache entry would flow into the
       # release (zizmor cache-poisoning). Release builds start clean.
 
-      - uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # v2.90.16
+      - uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
         with:
           tool: cargo-auditable
       - name: Build (auditable)
@@ -437,7 +437,7 @@ jobs:
       # Cargo.lock, so a poisoned cache entry would flow into the
       # release (zizmor cache-poisoning). Release builds start clean.
 
-      - uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # v2.90.16
+      - uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
         with:
           tool: cargo-auditable,cargo-deb,cargo-generate-rpm
       - name: Build (auditable)
